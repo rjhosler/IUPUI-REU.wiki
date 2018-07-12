@@ -76,20 +76,31 @@ track_granularity: Number of training iterations between saving out model parame
 * Calculates num_periods intensity values in increments of pred_interval_label. Returns intensity array of size [num_periods, xgridsize, ygridsize], array of Datetimes of size [num_periods] corresponding to intensity predictions and time in seconds between each intensity calculation
 #### get_events_for_api (Param list)
 ##### Param list
-> * start_time (Datetime of prediction starting time), num_periods (number of future predictions to generate), top_percent (intensity values in this percentile or higher are returned))
-Returns array of intensities with format [[lat, long, intensity] [lat, long, intensity]...], array of Datetimes of size [num_periods] corresponding to intensity predictions and time in seconds between each intensity calculation
-get_time_increment ()
-Returns time in seconds between each projected intensity predictions
-test_projection (test_points (Pandas dataframe of process points not used for training), num_hotspots (number of hotspots to compare), top_percent (intensity values in this percentile or higher are used for calculation))
-Displays top predicted and real hotspots. 
-Returns intensity prediction arrays, array of times at which intensities were predicted, array with number of predicted events in each cell, the locations of num_hotspots predicted hotspots in descending order, the total number of real events in each cell, the locations of num_hotspots real hotspots in descending order, the predictive accuracy index
-predictive_accuracy (Param list)
-Param list:
-tot_pred: 2D array of number of predicted events in each grid cell
-pred_locs: Indices of grid cells with largest amount of predicted events
-tot_events: 2D array of number of real events in each grid cell
-Returns the predictive accuracy index for given values, defined as hit_num/area_fraction
-locs_for_wasserstein (start_time (Datetime of prediction starting time), num_periods (number of future predictions to generate), top_percent (intensity values in this percentile or higher are returned))
-Returns summed intensity values in form of array( [[lat, long, intensity] [lat, long, intensity]...]) for use by Wasserstein class
-reshape_lam (lam (2D matrix of intensity values), list_format (‘np’ or None))
-Reshapes 2D intensity array into form of  [[lat, long, intensity] [lat, long, intensity]...]. If list_format != ‘np’, a list is returned. If list_format == ‘np’, a numpy array is returned
+> * start_time (Datetime of prediction starting time)
+> * num_periods (number of future predictions to generate)
+> * top_percent (intensity values in this percentile or higher are returned)
+* Returns array of intensities with format [[lat, long, intensity] [lat, long, intensity]...], array of Datetimes of size [num_periods] corresponding to intensity predictions and time in seconds between each intensity calculation
+#### get_time_increment ()
+* Returns time in seconds between each projected intensity predictions
+#### test_projection (Param list)
+##### Param list
+> * test_points (Pandas dataframe of process points not used for training)
+> * num_hotspots (number of hotspots to compare)
+> * top_percent (intensity values in this percentile or higher are used for calculation)
+* Displays top predicted and real hotspots. 
+* Returns intensity prediction arrays, array of times at which intensities were predicted, array with number of predicted events in each cell, the locations of num_hotspots predicted hotspots in descending order, the total number of real events in each cell, the locations of num_hotspots real hotspots in descending order, the predictive accuracy index
+#### predictive_accuracy (Param list)
+##### Param list:
+> * tot_pred: 2D array of number of predicted events in each grid cell
+> * pred_locs: Indices of grid cells with largest amount of predicted events
+> * tot_events: 2D array of number of real events in each grid cell
+* Returns the predictive accuracy index for given values, defined as hit_num/area_fraction
+#### locs_for_wasserstein (Param list)
+> * start_time (Datetime of prediction starting time)
+> * num_periods (number of future predictions to generate)
+> * top_percent (intensity values in this percentile or higher are returned)
+* Returns summed intensity values in form of array( [[lat, long, intensity] [lat, long, intensity]...]) for use by 
+#### reshape_lam (Param list)
+> * lam (2D matrix of intensity values)
+> * list_format (‘np’ or None))
+* Reshapes 2D intensity array into form of  [[lat, long, intensity] [lat, long, intensity]...]. If list_format != ‘np’, a list is returned. If list_format == ‘np’, a numpy array is returned
