@@ -1,4 +1,5 @@
 ### Class: Cluster (Init param list)
+##### Init param list
 > * n (number of clusters)
 > *  data (data to cluster over in the format of [xcoord, ycoord, intensity])
 #### wasserstein (lam)
