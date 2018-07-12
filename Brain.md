@@ -1,0 +1,22 @@
+#### emergencies() 
+* Handles GET request through flask. URL string parameters are start time, interval count, and time interval (15 minute default)
+* Returns the predicted intensities in a 100 by 100 grid for each specified interval.
+#### assignments() 
+* Handles the POST request through flask and uses the passed in json file of truck locations.
+* Returns the new truck locations based on Wasserstein barycenter calculations.
+#### filter_data (data)
+##### data
+> * data: truck data from the post request
+* Converts the json truck data into a numpy array and returns it
+#### wasserstein_cluster (Param list)
+##### Param list:
+> * trucks: the initial truck locations in latitude and longitude coordinates.
+> * interval_time: duration of each interval
+> * interval_count: amount of predicted intensities to sum and cluster over
+> * start_time: initial time before intervals
+> * em_data: predicted intensities to cluster over
+* Processes and clusters the data and returns the knew truck locations.
+#### shrink_data (trucks)
+##### trucks
+> * trucks: latitude and longitude location of the trucks
+* Filter out the trucks that cannot be moved.
