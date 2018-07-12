@@ -63,7 +63,7 @@ track_granularity: Number of training iterations between saving out model parame
 ##### save_tracked_params
 > * save_tracked_params: when set to true, will save out the tracked parameters
 * Saves final trained model parameters and (if specified) values of parameters over the course of the training process
-#### Param_examine()
+#### param_examine()
 * Displays Hawkes process theta values over training process as well as hour and day vectors for evaluating choice of their learning rate
 #### model_hotspot_examine(Param list)
 ##### Param list
