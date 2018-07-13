@@ -20,3 +20,9 @@
 ##### trucks
 > * trucks: latitude and longitude location of the trucks
 * Filter out the trucks that cannot be moved.
+#### close_assignment (Param list)
+##### Param list:
+> * centers: the current centers post cluster calculations
+> * trucks: the current location of movable trucks
+* Re-orders the centers to have every truck move to the closest center. This will minimize the drive time necessary for each truck after assignment.
+* Return the ordered centers
