@@ -12,6 +12,10 @@
 * Uses the sklearn kmeans algorithm to compute centers
 #### cluster_assignment() 
 * Assigns point to the closest (euclidean distance) centers
+#### remove_points (still_data)
+##### still_data
+> * still_data: locations of trucks that cannot move
+* Removes points that are closest to immovable trucks. We do not want to assign trucks to medical events that are already covered.
 #### calc_avg_dist() 
 * Computes the within-cluster average euclidean distance weighted by point intensities
 #### round_off() 
