@@ -14,8 +14,7 @@
 > * interval_time: duration of each interval
 > * interval_count: amount of predicted intensities to sum and cluster over
 > * start_time: initial time before intervals
-> * em_data: predicted intensities to cluster over
-* Processes and clusters the data and returns the knew truck locations.
+* Processes and clusters the data and returns the new truck locations.
 #### shrink_data (trucks)
 ##### trucks
 > * trucks: latitude and longitude location of the trucks
