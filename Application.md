@@ -6,7 +6,7 @@
 * Returns the new truck locations based on Wasserstein barycenter calculations.
 #### SingleProcessUpdate()
 * Handles GET request through flask. URL string parameters are xcoord (longitude), ycoord (latitude) and unix timestamp. 
-* Example URL: "http://127.0.0.1:5000/SingleProcessUpdate?xcoord=-86.43&ycoord=39.14&timestamp=1532959162".
+* Example URL: http://127.0.0.1:5000/SingleProcessUpdate?xcoord=-86.43&ycoord=39.14&timestamp=1532959162.
 * Calls update function in point process and returns confirmation message.
 #### ProcessUpdate()
 * Form request with login.html allows for CSV upload of data with column names 'XCOORD', 'YCOORD' and 'DATE_TIME' referring to longitude, latitude and datetime string '%Y-%m-%d %H:%M:%S' respectively.
