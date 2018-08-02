@@ -14,7 +14,7 @@
 > * lam_memory: Number of Lambda (intensity) values to save out to examine model performance before running predictions
 > * final_param_save_loc: Path to and name of .npz file where model parameters will be stored
 > * param_track_save_loc: Path to and name of .npz file where model parameters at various points in the training process will be saved for debugging purposes
-* NOTE on dimensional analysis: This class is initialized so that model parameters are calculated with 1 unit of time = 1 day. This means that the Hawkes process intensities have unit of # events/day. When projecting into the future, intensities are weighted by a probability vector with length set by pred_interval_label (a pred_interval_label of '15 minutes' results in a probability vector with length 96). A time unit of 1 day may not be appropriate for all data sets and may need to be altered. The pred_interval_weighting should be adjusted accordingly.  
+* NOTE on dimensional analysis: This class is initialized so that model parameters are calculated with 1 unit of time = 1 day. This means that the Hawkes process intensities have unit of # events/day. When projecting into the future, intensities are weighted by a probability vector with length set by pred_interval_label (a pred_interval_label of '15 minutes' results in a probability vector with length 96). A time unit of 1 day may not be appropriate for all data sets and may need to be altered. If these alterations are made, the pred_interval_weighting should be adjusted accordingly.  
 #### coord_to_grid (Param list)
 ##### Param list
 > * xcoord: longitude
