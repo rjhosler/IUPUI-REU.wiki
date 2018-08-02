@@ -31,6 +31,7 @@
 ##### Param list
 > * n_iter: number of iterations
 > * rand_centers: randomize centers after each iteration
+> * lam: Initial smoothing parameter. It is recommended to set this number near the length of the intensity data
 * Uses the wasserstein method while heuristically learning optimal smoothing parameters. Sets centers after computations and returns the lam value
 #### driving_distance (Param list)
 > * coord1: latitude and longitude coordinate
