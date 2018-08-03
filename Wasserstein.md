@@ -36,7 +36,7 @@
 #### driving_distance (Param list)
 > * coord1: latitude and longitude coordinate
 > * coord2: latitude and longitude coordinate
-* Query the google api to calculate and return the driving distance between the two coordinates.
+* Query the google api to calculate and return the driving distance (in kilometers) between the two coordinates.
 #### process_data_kmeans() 
 * Driver method to use the kmeans algorithm
 #### get_dist()  
