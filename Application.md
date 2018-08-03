@@ -25,7 +25,7 @@
 #### shrink_data (trucks)
 ##### trucks
 > * trucks: latitude and longitude location of the trucks
-* Filter out the trucks that cannot be moved.
+* Filter out non coordinate and virtual data.
 #### close_assignment (Param list)
 ##### Param list:
 > * centers: the current centers post cluster calculations
