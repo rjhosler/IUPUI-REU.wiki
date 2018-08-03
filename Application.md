@@ -1,6 +1,6 @@
 #### emergencies() 
 * Handles GET request through flask. URL string parameters are start time, interval count, and time interval (15 minute default)
-* Returns the predicted intensities in a 100 by 100 grid for each specified interval.
+* Returns the predicted intensities in a 70 by 50 grid for each specified interval.
 #### assignments() 
 * Handles the POST request through flask and uses the passed in json file of truck locations.
 * Returns the new truck locations based on Wasserstein barycenter calculations.
