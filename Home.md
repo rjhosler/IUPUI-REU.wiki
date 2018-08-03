@@ -1,5 +1,5 @@
 See the pages to the right for more documentation of our code.
 
-The main usage is shown below:
+This is the main idea:
 
 ![alt text](https://github.com/rjhosler/IUPUI-REU/blob/repository_images/system.png )
