@@ -9,7 +9,7 @@
 > * ymin: Smallest latitude coordinate in data set
 > * ymax: Largest latitude coordinate in data set
 > * w: List of omega values to use in fixed basis of Hawkes process exponential triggering kernels
-> * pred_interval_label: ‘hours’, ‘15minutes’, ‘minutes’. Determines the subdivision of future event predictions. ‘15minutes’ will allow the process to predict new intensity values every 15 minutes
+> * pred_interval_label: ‘hours’, ‘minutes’. Determines the subdivision of future event predictions. ‘15minutes’ will allow the process to predict new intensity values every 15 minutes
 > * track_granularity: Number of training iterations between saving out model parameters for debugging purposes. (Does not affect the training process) 
 > * lam_memory: Number of Lambda (intensity) values to save out to examine model performance before running predictions
 > * final_param_save_loc: Path to and name of .npz file where model parameters will be stored
